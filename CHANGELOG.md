@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update the openjdk25 package to 25.0.5.1_p2-r1, the Alpine 3.25 build of the same JDK
 - Update makefiles to v11.5.0
 - Update ces-build-lib to 6.3.0
+- Update dogu-build-lib to v5.1.1
 
 ## [25.0.5-4] - 2026-11-18
 ### Security
