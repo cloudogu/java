@@ -1,6 +1,6 @@
 JAVA_VERSION=17.0.21
 CHANGE_COUNTER=3
-BASE_IMAGE_VERSION=3.24.4-1
+BASE_IMAGE_VERSION=3.25.1-1
 JAVA_ALPINE_VERSION=17.0.21.1_p2-r0
 IMAGE_NAME=registry.cloudogu.com/official/java
 IMAGE_NAME_PRERELEASE=registry.cloudogu.com/prerelease_official/java
