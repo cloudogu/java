@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update base-image to 3.25.1-1 to get Alpine 3.25.1
 - Upgrade OpenJDK to v8.514.01
 - Update makefiles to v11.5.0
+- Update ces-build-lib to 6.3.0
 
 ## [8.512.01-1] - 2026-11-18
 ### Changed
