@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Update base-image to 3.25.1-1 to get Alpine 3.25.1
 - Update makefiles to v11.5.0
+- Update ces-build-lib to 6.3.0
 
 ## [21.0.13-3] - 2026-11-18
 ### Security
