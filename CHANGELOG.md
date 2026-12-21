@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Changed
 - Update base-image to 3.25.1-1 to get Alpine 3.25.1
+- Update makefiles to v11.5.0
 
 ## [11.0.33-1] - 2026-11-18
 ### Changed
